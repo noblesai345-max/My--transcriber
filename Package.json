@@ -1,0 +1,14 @@
+{
+  "name": "my-transcriber",
+  "version": "1.0.0",
+  "description": "Burmese Audio Transcription Website",
+  "main": "index.html",
+  "scripts": {
+    "dev": "echo 'No dev server needed'",
+    "build": "echo 'No build step needed'",
+    "start": "echo 'Static HTML site'"
+  },
+  "keywords": ["transcription", "burmese", "audio", "speech-to-text"],
+  "author": "Your Name",
+  "license": "MIT"
+}
